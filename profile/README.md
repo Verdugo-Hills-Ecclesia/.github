@@ -9,4 +9,5 @@ The GitHub home for the Verdugo Hills Christadelphian Ecclesia - a community of 
 - Community service and outreach projects
 - Tools for managing Ecclesia functions
 
-> "How good and pleasant it is when God's people live together in unity!" - Psalm 133:1 (NIV)
+> "Behold, how good and how pleasant it is\
+> For brothers to dwell together in unity!" - Psalm 133:1 (LSB)
